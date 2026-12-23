@@ -1,1 +1,132 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DOLLA BOTS</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#07110d;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:22px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #193b2a;
+}
+.logo{font-size:25px;font-weight:bold;color:#20e68a}
+.logo span{color:white}
+.menu{color:#20e68a;font-size:14px}
+.hero{padding:45px 22px 25px}
+.tag{
+ color:#20e68a;
+ font-size:12px;
+ letter-spacing:2px;
+}
+h1{font-size:38px;margin:15px 0}
+h1 span{color:#20e68a}
+.hero p{color:#a9b9af;line-height:1.6}
+.card{
+ margin:22px;
+ padding:22px;
+ background:#102219;
+ border:1px solid #205b3b;
+ border-radius:18px;
+}
+.bot-icon{
+ width:55px;height:55px;
+ background:#153e29;
+ border-radius:15px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:28px;
+}
+.status{color:#20e68a;font-size:12px;margin-top:20px}
+h2{font-size:21px}
+.description{color:#a9b9af;line-height:1.6;font-size:14px}
+.features{padding-left:18px;color:#d4e5da;line-height:2}
+button{
+ width:100%;
+ border:0;
+ padding:15px;
+ background:#20e68a;
+ color:#06140c;
+ border-radius:10px;
+ font-size:15px;
+ font-weight:bold;
+}
+footer{
+ text-align:center;
+ color:#718479;
+ padding:35px 15px;
+ font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">DOLLA<span> BOTS</span></div>
+ <div class="menu">BOT STORE ☰</div>
+</header>
+
+<section class="hero">
+ <div class="tag">WELCOME TO DOLLA BOTS</div>
+ <h1>Powerful Bots.<br>
+ <span>Smarter Experience.</span></h1>
+ <p>Discover powerful automation tools
+ designed to make your digital experience
+ easier and better.</p>
+</section>
+
+<div class="card">
+ <div class="bot-icon">🤖</div>
+ <div class="status">● FIRST BOT</div>
+ <h2>WhatsApp Multi-Device Bot</h2>
+ <p class="description">
+ A WhatsApp automation bot designed
+ to support multiple-device connectivity
+ and useful automated features.
+ </p>
+
+ <ul class="features">
+  <li>Multi-device support</li>
+  <li>Automated commands</li>
+  <li>Easy setup interface</li>
+  <li>More features coming soon</li>
+ </ul>
+
+ <button onclick="document.getElementById('details').scrollIntoView({behavior:'smooth'})">
+ VIEW BOT DETAILS →
+ </button>
+</div>
+
+<div class="card" id="details">
+ <h2>About this bot</h2>
+ <p class="description">
+ DOLLA BOTS is developing its first
+ WhatsApp Multi-Device Bot.
+ The actual bot connection and deployment
+ will be added separately.
+ </p>
+ <button onclick="alert('Thank you for choosing DOLLA BOTS! Bot setup is coming soon.')">
+ GET STARTED
+ </button>
+</div>
+
+<footer>
+ © 2026 DOLLA BOTS. ALL RIGHTS RESERVED.
+<br><br>
+Built for a smarter digital experience.
+</footer>
+
+</body>
+</html>
